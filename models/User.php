@@ -159,7 +159,7 @@ public function read_users() {
             $rol = new Rol();
             $rol = $rol->getrol_bycode($user['rol_code']);
             
-            // ✅ Creamos objeto VACÍO y usamos SETTERS
+            //  Creamos objeto VACÍO y usamos SETTERS
             $userObj = new User();
             $userObj->setUserCode($user['user_code']);
             $userObj->setUserName($user['user_name']);
@@ -168,7 +168,7 @@ public function read_users() {
             $userObj->setUserEmail($user['user_email']);
             $userObj->setUserPass($user['user_pass']);
             $userObj->setUserState($user['user_state']);
-            $userObj->setRol($rol); // ✅ Asignamos el objeto Rol
+            $userObj->setRol($rol); // Asignamos el objeto Rol
             
             array_push($userList, $userObj);
         }

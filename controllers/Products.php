@@ -61,16 +61,16 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST'){
         } 
 
         if ($_SERVER['REQUEST_METHOD'] == 'POST'){
-    // ✅ PRIMERO VALIDAMOS
+    //  PRIMERO VALIDAMOS
     if (!isset($_POST['category_code']) || empty($_POST['category_code'])) {
-        die("⚠️ Debes seleccionar una categoría");
+        die(" Debes seleccionar una categoría");
     }
     
     $categoryObj = new Category();
     $category = $categoryObj->getcategory_bycode($_POST['category_code']);
     
     if ($category === null) {
-        die("⚠️ La categoría no fue encontrada");
+        die(" La categoría no fue encontrada");
     }
     
     $productUpdate = new Product();
